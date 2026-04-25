@@ -1,0 +1,64 @@
+{
+    "name": "mdpi-writer-mcp-server",
+    "version": "1.0.0",
+    "description": "一个基于mdpi的论文书写工具，针对特定领域研究进行论文文章书写",
+    "main": "build/index.js",
+    "bin": {
+        "mdpi-writer-mcp-server": "build/index.js"
+    },
+    "type": "module",
+    "scripts": {
+        "build": "tsc",
+        "start": "node build/index.js",
+        "dev": "tsx src/index.ts",
+        "prepublishOnly": "npm run build"
+    },
+    "files": [
+        "build/**/*",
+        "README.md"
+    ],
+    "keywords": [
+        "mcp",
+        "mdpi",
+        "paper",
+        "ai",
+        "writer",
+        "chinese",
+        "tts",
+        "academic",
+        "research"
+    ],
+    "author": {
+        "name": "yeffky",
+        "url": "https://github.com/yeffky"
+    },
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/yeffky/mdpi-writer-mcp-server.git"
+    },
+    "bugs": {
+        "url": "https://github.com/yeffky/mdpi-writer-mcp-server/issues"
+    },
+    "homepage": "https://github.com/yeffky/mdpi-writer-mcp-server#readme",
+    "dependencies": {
+        "@agentic/arxiv": "^7.6.7",
+        "@modelcontextprotocol/sdk": "^0.6.0",
+        "axios": "^1.6.0",
+        "pdf-parse": "^1.1.1",
+        "pdfreader": "^3.0.7"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "@types/pdf-parse": "^1.1.5",
+        "tsx": "^4.0.0",
+        "typescript": "^5.0.0"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "publishConfig": {
+        "access": "public",
+        "registry": "https://registry.npmjs.org/"
+    }
+}
